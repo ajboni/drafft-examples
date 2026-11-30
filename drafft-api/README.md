@@ -18,4 +18,4 @@ Quick checklist:
 - Lists are summaries; use `include=content` only when needed.
 - For scene questions, search `scope=nodes`, then read the dialogue with `/nodes?include=script`.
 - For script ownership, use `/references`: `dialogue-owner` is `ownedBy`; `dialogue-node-script` is `linkedBy`.
-- The write API is not available yet.
+- Writes use the separate write key and need `writesReady: true`. This preview supports `POST /v1/documents`, bundle import in `create`/`update`/`upsert` mode, and content `PATCH` for `Script`/`Gdd`; run imports and edits with `dryRun=true` first.

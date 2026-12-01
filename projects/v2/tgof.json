@@ -1647,115 +1647,238 @@
       "id": "20ceb119-282b-4070-b5fd-66d485c193f3",
       "key": "20ceb119-282b-4070-b5fd-66d485c193f3",
       "value": {
-        "rev": "2-d20708a333e1f367615e865fda4db6d4"
+        "rev": "8-8674a2fd3e3feb0dd63928fcfae8a0dd"
       },
       "doc": {
         "name": "Evergale Web",
         "content": {
           "nodes": [
             {
+              "width": 320,
+              "height": 220,
               "id": "C_KENJI",
               "type": "canvasNote",
               "position": {
-                "x": 400,
-                "y": 300
+                "x": 391.31145149110796,
+                "y": -416.50203693452306
               },
-              "width": 320,
-              "height": 220,
               "dragHandle": ".canvas-node-drag-handle",
               "data": {
                 "title": "Kenji",
-                "body": "The bridge between the human and divine worlds.\n\n**Trust:** Aries\n**Tension:** Scorpio\n**Chosen by:** Evergale Blade"
+                "body": "**The bridge between the human and divine worlds.**\n\n**Trust:** Aries\n**Tension:** Scorpio\n**Chosen by:** Evergale Blade\n\n[Open actor](/actor/172dc059-c9c4-47f7-ab05-93b716444230)"
               }
             },
             {
+              "width": 320,
+              "height": 220,
               "id": "C_ARIES",
               "type": "canvasNote",
               "position": {
-                "x": 40,
-                "y": 120
+                "x": -19.690590407697655,
+                "y": 109.14716538041861
               },
-              "width": 320,
-              "height": 220,
               "dragHandle": ".canvas-node-drag-handle",
               "data": {
                 "title": "Aries",
-                "body": "Goddess of animals and guardian of the forest.\n\n*“This one can.”*\n\n**Arc:** isolated → connected"
+                "body": "**Goddess of animals · guardian of the forest**\n\n*“This one can.”*\n\n**Arc:** isolated → connected\n\n[Open actor](/actor/6e90081e-4608-4cf1-bfd0-0686e4aaee9d)"
               }
             },
             {
+              "width": 320,
+              "height": 220,
               "id": "C_SCORPIO",
               "type": "canvasNote",
               "position": {
-                "x": 760,
+                "x": 833.2566336821744,
                 "y": 120
               },
-              "width": 320,
-              "height": 220,
               "dragHandle": ".canvas-node-drag-handle",
               "data": {
                 "title": "Scorpio",
-                "body": "Goddess of war and keeper of the sword’s trial.\n\n**Arc:** stoic → hopeful"
+                "body": "**Goddess of war · keeper of the sword’s trial**\n\n**Arc:** stoic → hopeful\n\n[Open actor](/actor/4c8531f8-c503-4bb6-abe2-95ed249efa5b)"
               }
             },
             {
+              "width": 320,
+              "height": 220,
               "id": "C_BLADE",
               "type": "canvasNote",
               "position": {
                 "x": 400,
                 "y": -40
               },
-              "width": 320,
-              "height": 220,
               "dragHandle": ".canvas-node-drag-handle",
               "data": {
                 "title": "Evergale Blade",
-                "body": "A sword moved by feelings, not stone.\n\n**Activation:** love"
+                "body": "**A sword moved by feelings, not stone.**\n\n**Activation:** love\n\n[Open item](/item/bc81dca9-283b-4a05-8910-eb21dff3d229)"
               }
             },
             {
+              "width": 320,
+              "height": 220,
               "id": "C_HEART",
               "type": "canvasNote",
               "position": {
                 "x": 400,
                 "y": 620
               },
-              "width": 320,
-              "height": 220,
               "dragHandle": ".canvas-node-drag-handle",
               "data": {
                 "title": "Heart’s Awakening",
-                "body": "The final trial: prove the heart’s resolve.\n\n**Quest:** hearts_awakening"
+                "body": "**The final trial: prove the heart’s resolve.**\n\n**Quest:** `hearts_awakening`\n\n[Open quest](/quest/e5eb7470-a4fa-4197-bfc7-857d0535e168)"
               }
             },
             {
+              "width": 320,
+              "height": 220,
               "id": "C_KITTEN",
               "type": "canvasNote",
               "position": {
-                "x": 40,
-                "y": 500
+                "x": -14.264173097906962,
+                "y": 524.4188778940581
               },
-              "width": 320,
-              "height": 220,
               "dragHandle": ".canvas-node-drag-handle",
               "data": {
                 "title": "Lost Kitten",
-                "body": "The small creature that first brought Aries and Kenji together."
+                "body": "The small creature that first brought Aries and Kenji together.\n\n[Open item](/item/eb8dd128-63ee-4a07-ab5e-c02d1650bbb2)"
               }
             },
             {
+              "width": 320,
+              "height": 220,
               "id": "C_LIBRARY",
               "type": "canvasNote",
               "position": {
-                "x": 760,
-                "y": 500
+                "x": 847.988437951238,
+                "y": 474.60965461045294
               },
-              "width": 320,
-              "height": 220,
               "dragHandle": ".canvas-node-drag-handle",
               "data": {
                 "title": "Library",
-                "body": "Where the hidden book remembers the sword.\n\n**Scene:** Library Night"
+                "body": "Where the hidden book remembers the sword.\n\n**Scene:** Library Night\n\n[Open scene](/scene/2438f6ef-ae74-4ffd-ac36-1fc4192585d8) · [Open book](/item/606f333c-2fe8-4381-818f-0f6d85aa75e5)"
+              }
+            },
+            {
+              "id": "C_LEGEND",
+              "type": "canvasNote",
+              "position": {
+                "x": -440,
+                "y": -416
+              },
+              "width": 320,
+              "height": 260,
+              "dragHandle": ".canvas-node-drag-handle",
+              "data": {
+                "title": "How to read",
+                "body": "# How to read\n\n**Green** — trust / bond\n**Red** — tension\n**Purple** — rivalry\n**Amber** — blade / trial\n**Blue** — knowledge / route\n\nScenarios are explicit branches. Load one and replay **Library Night**."
+              }
+            },
+            {
+              "id": "C_DOCS",
+              "type": "canvasNote",
+              "position": {
+                "x": 1200,
+                "y": -416
+              },
+              "width": 320,
+              "height": 260,
+              "dragHandle": ".canvas-node-drag-handle",
+              "data": {
+                "title": "Showcase docs",
+                "body": "# Showcase docs\n\n[Feature Showcase: Library Night](/gdd/be094515-5d90-41f5-8c28-5906e210f95c)\n\n[Relationship Tracker](/gdd/31b4a172-bd88-4313-98c8-f45fb0f46bb4)\n\n[Library Night scene](/scene/2438f6ef-ae74-4ffd-ac36-1fc4192585d8)"
+              }
+            },
+            {
+              "id": "C_WARM",
+              "type": "canvasNote",
+              "position": {
+                "x": -300,
+                "y": 900
+              },
+              "width": 300,
+              "height": 230,
+              "dragHandle": ".canvas-node-drag-handle",
+              "data": {
+                "title": "Warm",
+                "body": "# Warm\n\n`trust 4` · `libraryLore: love` · `book route`\n\n[Open scenario](/scenario/8998697a-7904-43b4-b6be-b3acbc076b74)"
+              }
+            },
+            {
+              "id": "C_MYSTERY",
+              "type": "canvasNote",
+              "position": {
+                "x": 400,
+                "y": 900
+              },
+              "width": 300,
+              "height": 230,
+              "dragHandle": ".canvas-node-drag-handle",
+              "data": {
+                "title": "Mystery",
+                "body": "# Mystery\n\n`trust 2` · `libraryLore: map` · `book route`\n\n[Open scenario](/scenario/37a7f6d8-639f-4719-a1cd-b8ede8e95e77)"
+              }
+            },
+            {
+              "id": "C_SOFT",
+              "type": "canvasNote",
+              "position": {
+                "x": 1100,
+                "y": 900
+              },
+              "width": 300,
+              "height": 230,
+              "dragHandle": ".canvas-node-drag-handle",
+              "data": {
+                "title": "Soft",
+                "body": "# Soft\n\n`trust 3` · `libraryLore: fear` · `Aries route`\n\n[Open scenario](/scenario/6ff0c9c9-c960-4de9-95cd-8b70d15da55b)"
+              }
+            },
+            {
+              "id": "C_ARIES_PORTRAIT",
+              "type": "canvasImage",
+              "position": {
+                "x": -300,
+                "y": 140
+              },
+              "width": 220,
+              "height": 280,
+              "dragHandle": ".canvas-node-drag-handle",
+              "data": {
+                "title": "Aries portrait",
+                "src": "drafft://image/68d9b27e-0b31-4e00-ae4e-e399b5c42373",
+                "attachmentId": "68d9b27e-0b31-4e00-ae4e-e399b5c42373"
+              }
+            },
+            {
+              "id": "C_KENJI_PORTRAIT",
+              "type": "canvasImage",
+              "position": {
+                "x": 391,
+                "y": -760
+              },
+              "width": 220,
+              "height": 280,
+              "dragHandle": ".canvas-node-drag-handle",
+              "data": {
+                "title": "Kenji portrait",
+                "src": "drafft://image/acd04a9c-9ae7-4666-9ec8-d606e462ab7f",
+                "attachmentId": "acd04a9c-9ae7-4666-9ec8-d606e462ab7f"
+              }
+            },
+            {
+              "id": "C_SCORPIO_PORTRAIT",
+              "type": "canvasImage",
+              "position": {
+                "x": 1200,
+                "y": 140
+              },
+              "width": 220,
+              "height": 280,
+              "dragHandle": ".canvas-node-drag-handle",
+              "data": {
+                "title": "Scorpio portrait",
+                "src": "drafft://image/73d1a3ab-b75e-416e-bb1d-0e72b594108d",
+                "attachmentId": "73d1a3ab-b75e-416e-bb1d-0e72b594108d"
               }
             }
           ],
@@ -1836,6 +1959,83 @@
                 "stroke": "#60a5fa",
                 "strokeWidth": 2.5
               }
+            },
+            {
+              "id": "2138f8c4-2760-4aba-ac65-9121eb0c6c86",
+              "source": "C_LIBRARY",
+              "target": "C_WARM",
+              "type": "floating",
+              "label": "Warm",
+              "style": {
+                "stroke": "#60a5fa",
+                "strokeWidth": 2.5
+              }
+            },
+            {
+              "id": "fa1f403a-c7a5-45aa-8f75-b645f2eab41d",
+              "source": "C_LIBRARY",
+              "target": "C_MYSTERY",
+              "type": "floating",
+              "label": "Mystery",
+              "style": {
+                "stroke": "#60a5fa",
+                "strokeWidth": 2.5
+              }
+            },
+            {
+              "id": "b18cf4b5-60d9-43d0-8d4c-d9ed3b94441f",
+              "source": "C_LIBRARY",
+              "target": "C_SOFT",
+              "type": "floating",
+              "label": "Soft",
+              "style": {
+                "stroke": "#60a5fa",
+                "strokeWidth": 2.5
+              }
+            },
+            {
+              "id": "d68135f7-7e8c-4280-b204-584b702f44ed",
+              "source": "C_WARM",
+              "target": "C_HEART",
+              "type": "floating",
+              "label": "love",
+              "style": {
+                "stroke": "#22c55e",
+                "strokeWidth": 2.5
+              }
+            },
+            {
+              "id": "7305dd77-fa4a-4283-9b40-0ac06be5520c",
+              "source": "C_MYSTERY",
+              "target": "C_HEART",
+              "type": "floating",
+              "label": "map",
+              "style": {
+                "stroke": "#60a5fa",
+                "strokeWidth": 2.5
+              }
+            },
+            {
+              "id": "13ba71db-1fd9-45fa-8bf7-013434b3d3ba",
+              "source": "C_SOFT",
+              "target": "C_HEART",
+              "type": "floating",
+              "label": "fear",
+              "style": {
+                "stroke": "#a855f7",
+                "strokeWidth": 2.5
+              }
+            },
+            {
+              "id": "bfc4225e-4b76-4d87-ad51-68e77aa029ee",
+              "source": "C_LIBRARY",
+              "target": "C_SCORPIO",
+              "type": "floating",
+              "label": "Finds Scorpio studying",
+              "style": {
+                "stroke": "#f59e0b",
+                "strokeWidth": 2.5
+              }
             }
           ]
         },
@@ -1849,7 +2049,7 @@
         "isReadOnly": false,
         "created": "2026-11-26T16:18:20.633Z",
         "createdBy": "5222369",
-        "modified": "2026-11-26T16:18:20.633Z",
+        "modified": "2026-11-30T18:58:28.567Z",
         "modifiedBy": "5222369",
         "comments": "",
         "collection": "Canvas",
@@ -1858,7 +2058,7 @@
         "alias": "jewellery",
         "lastModified": "2026-11-26T16:18:20.633Z",
         "_id": "20ceb119-282b-4070-b5fd-66d485c193f3",
-        "_rev": "2-d20708a333e1f367615e865fda4db6d4"
+        "_rev": "8-8674a2fd3e3feb0dd63928fcfae8a0dd"
       }
     },
     {
